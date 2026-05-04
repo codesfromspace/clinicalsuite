@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Clinical Suite</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Lokální pracovní program</p>
+        <h1>Clinical Suite</h1>
+      </div>
+      <nav class="tabs" aria-label="Aplikace">
+        <button class="tab active" type="button" data-app="synapse">Synapse</button>
+        <button class="tab" type="button" data-app="paperbrief">PaperBrief</button>
+        <button class="tab" type="button" data-app="clock">Hodiny</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="status-strip" aria-label="Stav služeb">
+        <div class="status-item">
+          <span class="dot pending" data-status-dot="synapse"></span>
+          <span>Synapse</span>
+        </div>
+        <div class="status-item">
+          <span class="dot pending" data-status-dot="paperbrief"></span>
+          <span>PaperBrief</span>
+        </div>
+        <div class="status-item">
+          <span class="dot pending" data-status-dot="clock"></span>
+          <span>Hodiny</span>
+        </div>
+      </section>
+
+      <section class="workspace" aria-label="Pracovní plocha">
+        <div class="frame-toolbar">
+          <div>
+            <strong data-current-name>Synapse</strong>
+            <span data-current-url>http://127.0.0.1:3000/</span>
+          </div>
+          <a data-open-link href="http://127.0.0.1:3000/" target="_blank" rel="noreferrer">Otevřít zvlášť</a>
+        </div>
+        <iframe
+          title="Clinical Suite app frame"
+          src="http://127.0.0.1:3000/"
+          data-app-frame
+        ></iframe>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
